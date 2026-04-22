@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adem Gamer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #020617;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    background: #020617;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #38bdf8;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 45px;
+    color: #22c55e;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #38bdf8;
+}
+
+/* Games */
+.games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #0f172a;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+}
+
+.card p {
+    padding: 0 10px 15px;
+    color: #94a3b8;
+}
+
+/* Accordion */
+.accordion {
+    background: #1e293b;
+    padding: 15px;
+    margin: 10px 0;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.panel {
+    display: none;
+    padding: 10px;
+    background: #0f172a;
+    border-radius: 10px;
+}
+
+/* WhatsApp Button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">عني</a>
+    <a href="#games">ألعابي</a>
+    <a href="#guide">شروحات</a>
+</nav>
+
+<header>
+    <h1>Adem Gamer 🎮</h1>
+    <p>محترف Free Fire 🔥</p>
+</header>
+
+<section id="about">
+    <h2>🎯 عني</h2>
+    <p>لاعب يحب التحدي والتطوير المستمر في الألعاب.</p>
+</section>
+
+<section id="games">
+    <h2>🎮 ألعابي</h2>
+
+    <div class="games">
+        <div class="card">
+            <img src="https://images.alphacoders.com/119/1192240.jpg">
+            <h3>Free Fire</h3>
+            <p>باتل رويال سريعة 🔥</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.alphacoders.com/109/1090283.jpg">
+            <h3>Terraria</h3>
+            <p>مغامرات وبناء ⚔️</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.alphacoders.com/121/1214265.jpg">
+            <h3>PUBG</h3>
+            <p>بقاء وتكتيك 🎯</p>
+        </div>
+    </div>
+</section>
+
+<section id="guide">
+    <h2>📘 شروحات Free Fire</h2>
+
+    <div class="accordion">🎯 أفضل إعدادات الحساسية</div>
+    <div class="panel">
+        <p>اجعل الحساسية العامة عالية لتسهيل الهيدشوت.</p>
+    </div>
+
+    <div class="accordion">🔫 أفضل الأسلحة</div>
+    <div class="panel">
+        <p>استعمل MP40 و AK حسب القتال.</p>
+    </div>
+
+    <div class="accordion">🏆 كيف تربح بسرعة</div>
+    <div class="panel">
+        <p>انزل في مكان هادئ واجمع لوت قوي ثم قاتل بذكاء.</p>
+    </div>
+
+</section>
+
+<!-- WhatsApp -->
+<a class="whatsapp" href="https://wa.me/21656866975" target="_blank">💬</a>
+
+<script>
+let acc = document.getElementsByClassName("accordion");
+
+for (let i = 0; i < acc.length; i++) {
+    acc[i].onclick = function () {
+        let panel = this.nextElementSibling;
+        panel.style.display = panel.style.display === "block" ? "none" : "block";
+    }
+}
+</script>
+
+</body>
+</html>
